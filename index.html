@@ -161,7 +161,7 @@
               <h3>Sexistential - Robyn</h3>
               <p class="price">$850 MXN</p>
               <p class="description"></p>
-              <button type="button" class="btn card" onclick="openModal('modal-caja')">Ver producto</button>
+              <button type="button" class="btn card" onclick="openModal('modal-Favoritos 2026')">Ver producto</button>
             </div>
           </article>
 
@@ -173,7 +173,7 @@
               <h3>U - Underscores</h3>
               <p class="price">$850 MXN</p>
               <p class="description"></p>
-              <button type="button" class="btn card" onclick="openModal('modal-caja')">Ver producto</button>
+              <button type="button" class="btn card" onclick="openModal('modal-Favoritos 2026')">Ver producto</button>
             </div>
           </article>
          <!--Producto 3- TARJETA--> 
@@ -184,9 +184,9 @@
               <h3>WORST GIRL OF AMERICA - SLAYYYTER</h3>
               <p class="price">$850 MXN</p>
               <p class="description"></p>
-              <button type="button" class="btn card" onclick="openModal('modal-caja')">Ver producto</button>
+              <button type="button" class="btn card" onclick="openModal('modal-Favoritos 2026')">Ver producto</button>
             </div>
-          </article>
+                    </article>
         </div>  
         </div>
     </section>
@@ -308,6 +308,7 @@
           <ul>
             <li><i data-lucide="instagram"></i> <a href="https://www.instagram.com/o.juareezz/" target="_blank" rel="noopener noreferrer">@o.juareezz</a></li>
             <li><i data-lucide="mail"></i> <a href="oi.juarez@ebc.edu.mx">oi.juarez@ebc.edu.mx</a></li>
+            <li><i data-lucide="mapa-pin"></i> <a href="https://maps.app.goo.gl/AKETmTfbja2RwSsd9">San Andrés Atenco</a></li>
             <li><i data-lucide="clock-3"></i> Lunes a sábado, 10:00 a 19:00</li>
           </ul>
         </aside>
@@ -323,6 +324,68 @@
     <p>© <span id="current-year"></span> TU MARCA. Todos los derechos reservados.</p>
     <a href="#inicio">Volver arriba ↑</a>
   </footer>
+
+    <!-- MODAL PARA LOS PRODUCTOS O SERVICIOS, ETC-->
+      <div id="modal-Favoritos 2026" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-Vinil">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="img/img1.png" alt="Sexistential - Robyn">
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-Favoritos 2026')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="modal-Vinil">Sexistential - Robyn</h2>
+        <p class="price">$850 MXN</p>
+        <p>Un álbum pop audaz y liberador que convierte el deseo, la confianza y la autoexpresión en una celebración sin filtros.</p>
+        <h3></h3>
+        <ul>
+          <li>Un regalo para celebrar tu libertad y tu lado más atrevido.</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero pedir Sexistential de Robyn')">Pedir por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-Vinil" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-Vinil">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="img/img4.png" alt="U - Underscores">
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-Favoritos 2026')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="modal-Vinil">U - Underscores</h2>
+        <p class="price">$850 MXN</p>
+        <p>Un vinilo de sonido electrónico experimental y energía impredecible, ideal para quienes buscan descubrir algo distinto.</p>
+        <h3></h3>
+        <ul>
+          <li>Para descubrir, escuchar y volver a empezar.</li>
+          
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero pedir U de Underscores')">Pedir por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-Vinil" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-Vinil">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="img/img6.png" alt="WORST GIRL OF AMERICA - SLAYYYTER">
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-Favoritos 2026')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="modal-Vinil">WORST GIRL OF AMERICA - SLAYYYTER</h2>
+        <p class="price">$850 MXN</p>
+        <p>Pop provocador y lleno de actitud, con una estética irreverente que destaca en cualquier colección.</p>
+        <h3></h3>
+        <ul>
+          <li>Que este disco acompañe tus momentos más atrevidos.</li>
+          
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero pedir WORST GIRL OF AMERICA de SLAYYYTER')">Pedir por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
 
   <script src="js/script.js"></script>
 </body>
