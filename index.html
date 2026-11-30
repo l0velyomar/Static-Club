@@ -62,7 +62,7 @@
 
 
       <!-- VIDEO -->
-      <article class="media-card media-cardvideo" data-video-card>
+      <article class="media-card media-card-video" data-video-card>
         <!-- Sustituye el archivo de video por el tuyo. Se recomienda MP4  -->
         <video
           class="media-card media-card-video"
@@ -167,36 +167,75 @@
 
         <!--Producto 2- TARJETA--> 
           <article class="product-card reveal">
-            <img src="img/img4.png" alt="Favoritos 2026">
+            <img src="img/img4.png" alt="Experimental">
             <div class="product-body">
-              <span class="tag">Favoritos 2026</span>
+              <span class="tag">Experimental</span>
               <h3>U - Underscores</h3>
               <p class="price">$850 MXN</p>
               <p class="description"></p>
-              <button type="button" class="btn card" onclick="openModal('modal-Favoritos 2026')">Ver producto</button>
+              <button type="button" class="btn card" onclick="openModal('modal-Experimental')">Ver producto</button>
             </div>
           </article>
          <!--Producto 3- TARJETA--> 
           <article class="product-card reveal">
-            <img src="img/img6.png" alt="Favoritos 2026">
+            <img src="img/img6.png" alt="Pop">
             <div class="product-body">
-              <span class="tag">Favoritos 2026</span>
+              <span class="tag">Pop</span>
               <h3>WORST GIRL OF AMERICA - SLAYYYTER</h3>
               <p class="price">$850 MXN</p>
               <p class="description"></p>
-              <button type="button" class="btn card" onclick="openModal('modal-Favoritos 2026')">Ver producto</button>
+              <button type="button" class="btn card" onclick="openModal('modal-Pop')">Ver producto</button>
             </div>
                     </article>
-        </div>  
-        </div>
+       
+
+        <!--Producto 4- TARJETA-->
+
+          <article class="product-card reveal">
+            <img src="img/img2.jpg" alt="Dance">
+            <div class="product-body">
+              <span class="tag">Dance</span>
+              <h3>Ö - Fcukers</h3>
+              <p class="price">$850 MXN</p>
+              <p class="description"></p>
+              <button type="button" class="btn card" onclick="openModal('modal-Dance')">Ver producto</button>
+            </div>
+          </article>
+
+        <!--Producto 5- TARJETA--> 
+          <article class="product-card reveal">
+            <img src="img/img3.jpg" alt="Pop/Rock">
+            <div class="product-body">
+              <span class="tag">Pop/Rock<Pop>
+              </span>
+              <h3>Music, Fashion, Film - Charli xcx</h3>
+              <p class="price">$850 MXN</p>
+              <p class="description"></p>
+              <button type="button" class="btn card" onclick="openModal('modal-Pop/Rock')">Ver producto</button>
+            </div>
+          </article>
+         <!--Producto 6- TARJETA--> 
+          <article class="product-card reveal">
+            <img src="img/img5.jpg" alt="Vanguardista">
+            <div class="product-body">
+              <span class="tag">Vanguardista</span>
+              <h3>Oil of every pearl's un-insides - SOPHIE</h3>
+              <p class="price">$850 MXN</p>
+              <p class="description"></p>
+              <button type="button" class="btn card" onclick="openModal('modal-Vanguardista')">Ver producto</button>
+            </div>
+                    </article>
+                     </div> 
+    </div></div>
     </section>
+
       
     <!--sección de diferenciadores-->
 
     <section id="beneficios" class="unicos">
       <div class="container">
         <div class="section-heading reveal">
-          <h2>¿Por qué elegirnos?</h2>
+          <h2 id="about">¿Por qué elegirnos?</h2>
         </div>
 
         
@@ -345,13 +384,14 @@
     </div>
   </div>
 
-  <div id="modal-Vinil" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-Vinil">
+  <div id="modal-Experimental" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-Vinil">
     <div class="modal-panel">
       <div class="modal-image">
         <img src="img/img4.png" alt="U - Underscores">
-        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-Favoritos 2026')"><i data-lucide="x"></i></button>
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-Experimental')"><i data-lucide="x"></i></button>
       </div>
-      <div class="modal-body">
+
+      <div class="modal-Experimental">
         <h2 id="modal-Vinil">U - Underscores</h2>
         <p class="price">$850 MXN</p>
         <p>Un vinilo de sonido electrónico experimental y energía impredecible, ideal para quienes buscan descubrir algo distinto.</p>
@@ -365,11 +405,11 @@
     </div>
   </div>
 
-  <div id="modal-Vinil" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-Vinil">
+  <div id="modal-Pop" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-Vinil">
     <div class="modal-panel">
       <div class="modal-image">
         <img src="img/img6.png" alt="WORST GIRL OF AMERICA - SLAYYYTER">
-        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-Favoritos 2026')"><i data-lucide="x"></i></button>
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-Pop')"><i data-lucide="x"></i></button>
       </div>
       <div class="modal-body">
         <h2 id="modal-Vinil">WORST GIRL OF AMERICA - SLAYYYTER</h2>
@@ -381,6 +421,88 @@
           
         </ul>
         <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero pedir WORST GIRL OF AMERICA de SLAYYYTER')">Pedir por WhatsApp</button>
+      </div>
+      <!-- PRODUCTO 4: DANCE -->
+<div id="modal-Dance" class="modal"
+     role="dialog"
+     aria-modal="true"
+     aria-labelledby="titulo-Dance">
+
+  <div class="modal-panel">
+
+    <div class="modal-image">
+      <img src="img/img2.jpg" alt="Ö - Fcukers">
+
+      <button type="button"
+              class="modal-close"
+              aria-label="Cerrar producto"
+              onclick="closeModal('modal-Dance')">
+        <i data-lucide="x"></i>
+      </button>
+    </div>
+
+    <div class="modal-body">
+      <h2 id="titulo-Dance">Ö - Fcukers</h2>
+
+      <p class="price">$850 MXN</p>
+
+      <p>
+        Un álbum de música electrónica y dance, ideal para quienes disfrutan
+        de ritmos intensos y bailables.
+      </p>
+
+      <h3>Detalles del producto</h3>
+
+      <ul>
+        <li>Artista: Fcukers.</li>
+        <li>Género: Dance y electrónica.</li>
+      </ul>
+
+      <button type="button"
+              class="btn primary"
+              onclick="openWhatsApp('Hola, quiero pedir Ö de Fcukers')">
+        Pedir por WhatsApp
+      </button>
+    </div>
+
+  </div>
+</div>
+  <div id="modal-Pop/Rock" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-Vinil">
+    <div class="modal-body">
+      <div class="modal-image">
+        <img src="img/img3.jpg" alt="Music, Fashion, Film - Charli xcx">
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-Pop/Rock')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="modal-Vinil">Music, Fashion, Film - Charli xcx</h2>
+        <p class="price">$850 MXN</p>
+        <p>Un vinilo de sonido electrónico experimental y energía impredecible, ideal para quienes buscan descubrir algo distinto.</p>
+        <h3></h3>
+        <ul>
+          <li>Para descubrir, escuchar y volver a empezar.</li>
+          
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero pedir Music, Fashion, Film de Charli xcx')">Pedir por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-Vanguardista" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-Vinil">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="img/img5.jpg" alt="Oil of every pearl's un-insides - SOPHIE">
+        <button type="button" class="modal-close" aria-label="Cerrar producto" onclick="closeModal('modal-Vanguardista')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="modal-Vinil">Oil of every pearl's un-insides - SOPHIE</h2>
+        <p class="price">$850 MXN</p>
+        <p>Pop provocador y lleno de actitud, con una estética irreverente que destaca en cualquier colección.</p>
+        <h3></h3>
+        <ul>
+          <li>Que este disco acompañe tus momentos más atrevidos.</li>
+          
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero pedir Oil of every pearls un-insides de SOPHIE')">Pedir por WhatsApp</button>
       </div>
     </div>
   </div>

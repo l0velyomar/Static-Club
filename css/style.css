@@ -706,7 +706,7 @@ section {
 }
 .modal.is-open { display: flex; }
 .modal-panel {
-  width: min(100%, 580px);
+  width: min(100%, 420px); /* SI LO QUIERES MÁS PEQUEÑO, BAJARLE A */
   max-height: 92vh;
   overflow-y: auto;
   background: var(--paper);
@@ -715,7 +715,7 @@ section {
 }
 @keyframes modalIn { from { transform: translateY(22px); opacity: .5; } to { transform: translateY(0); opacity: 1; } }
 .modal-image { position: relative; }
-.modal-image img { width: 100%; height: 240px; object-fit: cover; }
+.modal-image img { width: 100%; height: 165px; object-fit: cover; } /*MAS PEQUEÑA LA IMAGEN DEL MODAL*/
 .modal-close {
   position: absolute;
   right: 1rem;
@@ -772,4 +772,10 @@ section {
   color: var(--cream);
   transform: translateY(-2px);
 }
-
+.gallery video,
+.gallery img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
